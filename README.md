@@ -2,8 +2,6 @@
 
 A small, security-focused Solidity project: deposit an ERC-20 token and withdraw it only **after a lock period you choose**. Built to demonstrate the secure-coding fundamentals that auditors and clients look for.
 
-> Project #1 in a build-in-public series taking Solidity + smart-contract security from basics to advanced. Built by a senior blockchain engineer (9+ yrs).
-
 ## What it does
 
 - **`RewardToken.sol`** — a clean ERC-20 (OpenZeppelin `ERC20` + `Ownable`) used as the deposit asset.
